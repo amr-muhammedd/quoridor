@@ -1,3 +1,7 @@
+# DEMO LINK
+
+https://drive.google.com/file/d/1BDcCRN_x7T9snWP6ES74Kpe_fZns33Ky/view?usp=drive_link
+
 # Quoridor Term Project
 
 Complete two-player Quoridor with a Tkinter GUI and classical-search AI.
